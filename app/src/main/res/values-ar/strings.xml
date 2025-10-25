@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Banque Misr</string>
+    <string name="lang">English</string>
+    <string name="user">اسم المستخدم</string>
+    <string name="pass">كلمة المرور</string>
+    <string name="forgot">"نسيت اسم المستخدم / كلمة المرور؟ "</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="help">مزيد من المساعده؟ </string>
+    <string name="contact"> اتصل بنا</string>
+    <string name="products">منتجاتنا</string>
+    <string name="rate">سعر الصرف</string>
+    <string name="tips">نصائح امنيه</string>
+    <string name="nearest">اقرب فرع أو ماكينة صراف الي</string>
+</resources>
